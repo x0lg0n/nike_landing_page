@@ -14,9 +14,9 @@
 
 <div align="center">
   
-  [![GitHub issues](https://img.shields.io/github/issues/your-username/nike_landing_page)](https://github.com/your-username/nike_landing_page/issues)
-  [![GitHub forks](https://img.shields.io/github/forks/your-username/nike_landing_page)](https://github.com/your-username/nike_landing_page/network)
-  [![GitHub stars](https://img.shields.io/github/stars/your-username/nike_landing_page)](https://github.com/your-username/nike_landing_page/stargazers)
+  [![GitHub issues](https://img.shields.io/github/issues/x0lg0n/nike_landing_page)](https://github.com/x0lg0n/nike_landing_page/issues)
+  [![GitHub forks](https://img.shields.io/github/forks/x0lg0n/nike_landing_page)](https://github.com/x0lg0n/nike_landing_page/network)
+  [![GitHub stars](https://img.shields.io/github/stars/x0lg0n/nike_landing_page)](https://github.com/x0lg0n/nike_landing_page/stargazers)
   
 </div>
 
